@@ -14,3 +14,10 @@ This project builds a recommendation engine that analyzes movie features such as
 - Scikit-learn
 - NLTK (Natural Language Processing)
 - Streamlit (for web app)
+
+# Machine Learning Concept
+- Content-Based Filtering
+- Cosine Similarity
+- Text Vectorization (Bag of Words)
+
+# Output of Movie Recommender System
