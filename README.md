@@ -21,6 +21,6 @@ This project builds a recommendation engine that analyzes movie features such as
 - Text Vectorization (Bag of Words)
 
 # Output of Movie Recommender System
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/b5bc3142-4e5d-4066-a529-a321c93e2de7" />
-<img width="500" height="300" alt="Screenshot 2026-04-04 120055" src="https://github.com/user-attachments/assets/d5261ada-b112-4b0e-a821-56f4d0affe3b" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/b5bc3142-4e5d-4066-a529-a321c93e2de7" />
+<img width="500" height="400" alt="Screenshot 2026-04-04 120055" src="https://github.com/user-attachments/assets/d5261ada-b112-4b0e-a821-56f4d0affe3b" />
 
